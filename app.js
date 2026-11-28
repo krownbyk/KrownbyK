@@ -192,9 +192,13 @@ function openAccount(){
       $("#accountMessage").textContent = "Creating your account...";
 
       const {data,error} = await db.auth.signUp({
-        email,password,
-        options:{data:{full_name:name}}
-      });
+  email,
+  password,
+  options: {
+    emailRedirectTo: "https://krownbyk.github.io/KrownbyK/",
+    data: { full_name: name }
+  }
+});
 
       if(error){
         $("#accountMessage").textContent = error.message;
