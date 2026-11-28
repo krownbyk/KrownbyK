@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e9a8bb">
+  <meta name="description" content="Krown by K — a luxury hair and beauty marketplace. Shop wigs, bundles, extensions, hair care and tools.">
+  <title>Krown by K | Your Crown. Your Beauty. Your Way.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">✧ FREE SHIPPING OFFERS FROM OUR SELLERS · DISCOVER YOUR NEXT CROWN ✧</div>
+  <header class="site-header">
+    <div class="utility-row">
+      <span class="social-note">BEAUTY · LUXURY · COMMUNITY</span>
+      <button class="text-button" id="accountButton" type="button">♡ Account</button>
+      <button class="text-button cart-open" type="button" aria-label="Open shopping bag">♕ Bag <span id="cartCount">0</span></button>
+    </div>
+    <a class="brand" href="#" aria-label="Krown by K home">
+      <span class="brand-crown">♛</span>
+      <span class="brand-name">KROWN BY K</span>
+      <span class="brand-tagline">Your Crown. Your Beauty. Your Way. ♡</span>
+    </a>
+    <div class="header-bottom">
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#seller">Sell With Us</a>
+        <a href="#vip">VIP Membership</a>
+        <a href="#partners">Partnerships</a>
+        <a href="#about">About</a>
+      </nav>
+      <label class="search-box">
+        <span class="sr-only">Search products</span>
+        <input id="searchInput" type="search" placeholder="Search hair, wigs, bundles…">
+        <span aria-hidden="true">⌕</span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE BEAUTY DESTINATION</p>
+        <h1>Luxury Hair.<br><em>Unmatched You.</em></h1>
+        <p>Discover beautiful finds from independent beauty businesses and established brands, all in one place.</p>
+        <a class="button button-dark" href="#shop">SHOP THE COLLECTION <span>→</span></a>
+        <div class="hero-note">A little sparkle. A lot of crown energy.</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative luxury pink beauty display">
+        <div class="ornament ornament-one">✧</div>
+        <div class="model-frame model-a"><span class="model-halo"></span><span class="model-label">THE BOLD</span></div>
+        <div class="model-frame model-b"><span class="model-halo"></span><span class="model-label">THE GLOW</span></div>
+        <div class="model-frame model-c"><span class="model-halo"></span><span class="model-label">THE ICON</span></div>
+        <div class="hero-stamp">K<br><small>BEAUTY</small></div>
+        <div class="ornament ornament-two">♕</div>
+      </div>
+    </section>
+
+    <section class="category-strip" aria-label="Shop categories">
+      <a class="category-tile" href="#shop" data-category="Bundles"><span class="category-icon">〰</span><span>Bundles</span></a>
+      <a class="category-tile" href="#shop" data-category="Wigs"><span class="category-icon">♛</span><span>Wigs</span></a>
+      <a class="category-tile" href="#shop" data-category="Extensions"><span class="category-icon">✧</span><span>Extensions</span></a>
+      <a class="category-tile" href="#shop" data-category="Hair Care"><span class="category-icon">❀</span><span>Hair Care</span></a>
+      <a class="category-tile" href="#shop" data-category="Tools"><span class="category-icon">◇</span><span>Tools</span></a>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE KROWN EDIT</p><h2>Shop the Collection</h2><p class="section-subtitle">A curated starting point for your next beauty favorite.</p></div>
+        <button class="text-button clear-filter" id="clearFilter" type="button">View all products ↗</button>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-chip active" data-filter="All" type="button">All</button>
+        <button class="filter-chip" data-filter="Wigs" type="button">Wigs</button>
+        <button class="filter-chip" data-filter="Bundles" type="button">Bundles</button>
+        <button class="filter-chip" data-filter="Extensions" type="button">Extensions</button>
+        <button class="filter-chip" data-filter="Hair Care" type="button">Hair Care</button>
+        <button class="filter-chip" data-filter="Tools" type="button">Tools</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="demo-note">Sample products are placeholders. Replace them with approved seller listings before accepting orders.</p>
+    </section>
+
+    <section class="feature-panels section-wrap">
+      <article class="feature-card vip-card" id="vip">
+        <p class="eyebrow">A LITTLE EXTRA LUXURY</p>
+        <h2>The Krown VIP Club</h2>
+        <p>Make room for member-only offers, early access and special beauty rewards.</p>
+        <a class="button button-light" href="#vip-details">Explore VIP</a>
+      </article>
+      <article class="feature-card seller-card" id="seller">
+        <p class="eyebrow">YOUR BRAND BELONGS HERE</p>
+        <h2>Sell With Us</h2>
+        <p>Are you a small beauty business? Apply to bring your products to the Krown by K community.</p>
+        <button class="button button-dark" type="button" data-open-modal="sellerModal">Start an application</button>
+      </article>
+      <article class="feature-card partner-card" id="partners">
+        <p class="eyebrow">FOR ESTABLISHED BRANDS</p>
+        <h2>Corporate Partnerships</h2>
+        <p>Explore promotional placements and advertising opportunities with Krown by K.</p>
+        <button class="button button-light" type="button" data-open-modal="partnerModal">Partner with us</button>
+      </article>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-mark">♛</div>
+      <div><p class="eyebrow">WELCOME TO THE KROWN FAMILY</p><h2>Beauty is better together.</h2><p>Krown by K is being built as a destination for hair and beauty discovery—bringing independent sellers and recognizable brands together in one stylish marketplace.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">KROWN BY K <span>♡</span></div>
+    <p>Your Crown. Your Beauty. Your Way.</p>
+    <div class="footer-links"><a href="#shop">Shop</a><a href="#seller">Sell with us</a><a href="#partners">Partnerships</a><a href="#about">About</a></div>
+    <small>© <span id="year"></span> Krown by K. All rights reserved.</small>
+    <small class="footer-disclaimer">Independent marketplace concept. Product availability, seller approval, checkout and shipping integrations must be configured before launch.</small>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-heading"><div><p class="eyebrow">YOUR SELECTIONS</p><h2>Your Bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="closeCart" aria-label="Close bag">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for a little luxury.</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Estimated subtotal</span><strong id="cartSubtotal">$0.00</strong></div><p class="checkout-note">Checkout is not connected in this starter version. No payment will be taken.</p><button class="button button-dark full-width" id="checkoutButton" type="button">Checkout coming soon</button></div>
+  </aside>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-button modal-close" id="closeModal" aria-label="Close">×</button>
+      <p class="eyebrow" id="modalEyebrow">KROWN BY K</p>
+      <h2 id="modalTitle">Join the Krown community</h2>
+      <p id="modalText">This is a preview form. It does not submit or store your information yet.</p>
+      <form id="interestForm">
+        <label>Your name<input name="name" required placeholder="Full name"></label>
+        <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Business name (if applicable)<input name="business" placeholder="Business or brand name"></label>
+        <label>Tell us a little more<textarea name="message" rows="3" placeholder="What would you like to share?"></textarea></label>
+        <button class="button button-dark full-width" type="submit">Preview application</button>
+      </form>
+      <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
